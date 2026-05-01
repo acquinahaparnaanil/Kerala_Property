@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T14:13:27 IST" name="Suite" finished-at="2026-04-29T14:14:08 IST" duration-ms="40575">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T14:13:27 IST" name="Test" finished-at="2026-04-29T14:14:08 IST" duration-ms="40575">
+      <class name="test.KPAddPropertyTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:test.KPAddPropertyTest@79079097]" started-at="2026-04-29T14:13:58 IST" name="method" finished-at="2026-04-29T14:13:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="AddPropertyTest()[pri:0, instance:test.KPAddPropertyTest@79079097]" started-at="2026-04-29T14:13:58 IST" name="AddPropertyTest" finished-at="2026-04-29T14:14:06 IST" duration-ms="8262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddPropertyTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:test.KPAddPropertyTest@79079097]" started-at="2026-04-29T14:14:06 IST" name="browserclose" finished-at="2026-04-29T14:14:06 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddPropertyTest status=SUCCESS method=KPAddPropertyTest.AddPropertyTest()[pri:0, instance:test.KPAddPropertyTest@79079097] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- test.KPAddPropertyTest -->
+      <class name="test.KPHomeTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="method" finished-at="2026-04-29T14:13:58 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="titleVerify()[pri:1, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="titleVerify" finished-at="2026-04-29T14:13:58 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="browserclose" finished-at="2026-04-29T14:13:58 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerify status=SUCCESS method=KPHomeTest.titleVerify()[pri:1, instance:test.KPHomeTest@3bf7ca37] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="method" finished-at="2026-04-29T14:13:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="textVerify()[pri:2, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="textVerify" finished-at="2026-04-29T14:13:58 IST" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textVerify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:test.KPHomeTest@3bf7ca37]" started-at="2026-04-29T14:13:58 IST" name="browserclose" finished-at="2026-04-29T14:13:58 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=textVerify status=SUCCESS method=KPHomeTest.textVerify()[pri:2, instance:test.KPHomeTest@3bf7ca37] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- test.KPHomeTest -->
+      <class name="test.KPLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.KPLoginTest@15de0b3c]" started-at="2026-04-29T14:13:27 IST" name="setUp" finished-at="2026-04-29T14:13:56 IST" duration-ms="28232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="method()[pri:0, instance:test.KPLoginTest@15de0b3c]" started-at="2026-04-29T14:13:56 IST" name="method" finished-at="2026-04-29T14:13:56 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="loginTest()[pri:0, instance:test.KPLoginTest@15de0b3c]" started-at="2026-04-29T14:13:56 IST" name="loginTest" finished-at="2026-04-29T14:13:58 IST" duration-ms="1961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:test.KPLoginTest@15de0b3c]" started-at="2026-04-29T14:13:58 IST" name="browserclose" finished-at="2026-04-29T14:13:58 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=KPLoginTest.loginTest()[pri:0, instance:test.KPLoginTest@15de0b3c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.KPLoginTest@15de0b3c]" started-at="2026-04-29T14:14:06 IST" name="teardown" finished-at="2026-04-29T14:14:08 IST" duration-ms="1746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.KPLoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
